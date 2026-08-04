@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Andreas Geamanu",
+    "role": "Co-Founder & CEO",
+    "photo": "",
+    "body": "We started Introw in May 2023 in an attic in Ghent. Just me, Simon, and Laurens.\n\nEighteen months later we moved into a real office in the Dok Noord tech district. Eighteen months after that, we closed $3 million to reinvent partner sales.\n\nI still think about the attic more than the funding announcement. That's where the actual decision got made: build a PRM that doesn't need partners to log in at all.\n\nEvery partner platform we'd used or seen before assumed a login was the starting point. We assumed the opposite. Partners already have a CRM they trust, a Slack they check constantly, an AI assistant they're already talking to. Meeting them there, instead of asking them to remember one more password, was the entire bet.\n\nIt sounded small in that attic. It's the reason our customers now see partner activity jump from 20% to 70% within weeks of switching over.\n\nFunding rounds make for a better headline. The attic is where the actual company got decided.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Andreas Geamanu",
+    "role": "Co-Founder & CEO",
+    "photo": "",
+    "body": "Deal intelligence in partner sales usually means one thing: a dashboard showing which deals are open. That's not intelligence. That's a list.\n\nReal deal intelligence means spotting risk before a deal stalls, not after.\n\nA partner deal that's gone quiet for twelve days looks identical to one that's quietly progressing, on a standard pipeline view. The difference only shows up when you're actually watching engagement signals: has the partner opened the shared content recently, has anyone touched the deal room, is the mutual action plan actually being worked through or just sitting there.\n\nWe built our deal intelligence layer specifically around that gap. Not a prettier dashboard. A system that flags the deal that looks fine on paper and isn't, days before a rep would have noticed on their own.\n\nMost partner programs still run on trust and quarterly check-ins. The programs actually scaling past a few dozen active partners can't run that way anymore, there simply isn't enough attention to go around, and that's exactly the point where deal intelligence stops being a nice-to-have and starts being the only way to catch a stalling deal before it's already gone.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Andreas Geamanu",
+    "role": "Co-Founder & CEO",
+    "photo": "",
+    "body": "Everyone's asking whether AI replaces the partner manager. Wrong question.\n\nThe better one: which specific parts of a partner manager's week were never actually strategic in the first place, and could always have been automated, we just didn't have the tooling until now.\n\nAnswering a partner's basic onboarding question at 11pm. Chasing a status update on a deal that hasn't moved. Manually pulling engagement data before a quarterly review. None of that required judgment. All of it consumed hours that could have gone toward the actual strategic work, which deals need real intervention, which partners are worth doubling down on, which parts of the program aren't working.\n\nWe built our AI agent specifically against that list, not to replace the partner manager's judgment, but to remove the unglamorous, repetitive work sitting in front of it. A partner asking a routine question at midnight gets an answer at midnight. The partner manager gets their morning back to actually think.\n\nI don't think AI in partnerships is about replacing anyone. It's about finally being honest about which parts of the job were busywork wearing a strategic costume, and building tools that finally admit it.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Simon Van Den Hende",
+    "role": "Co-Founder, CPO & Head of AI",
+    "photo": "",
+    "body": "Before Introw, I worked in visual effects. Black Mirror. Watchmen. Fast & Furious: Hobbs & Shaw.\n\nPeople assume that background has nothing to do with building B2B software. It's exactly why I approach AI engineering the way I do now.\n\nVFX work is, underneath the glamour, an exercise in making something completely artificial feel inevitable and real. A shot audiences never question took hundreds of small, deliberate technical decisions nobody's supposed to notice individually. The craft was invisible by design.\n\nBuilding AI into a partner platform, I still think in those terms. An AI agent answering a partner's question at midnight has to feel like a natural extension of the platform, not a bolted-on feature announcing itself. That takes the same obsessive attention to the small details nobody consciously notices, the response tone, the exact moment it defers to a human, the confidence it projects only when it's actually earned.\n\nI didn't expect a VFX career to transfer this directly into enterprise software. The actual skill, making something technically complex feel effortless to the person experiencing it, turned out to be exactly the same problem, just with a completely different canvas.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Simon Van Den Hende",
+    "role": "Co-Founder, CPO & Head of AI",
+    "photo": "",
+    "body": "Security reviews for PRM platforms usually focus on the obvious question: is customer data encrypted, is the vendor SOC2 certified. Those matter. They're not actually the hardest part of evaluating a platform's security posture.\n\nThe harder question: what happens to your partner data the moment a partner relationship ends. Most platforms answer this vaguely, if at all.\n\nA few things worth actually checking before trusting a platform with partner-sensitive data:\n\nDoes data access automatically revoke the moment a partner is offboarded, or does it require someone remembering to manually pull access.\n\nCan a partner see data belonging to a different partner, even accidentally, through a poorly scoped permission model.\n\nIs there a real audit trail showing exactly who accessed what, when, or does \"we log everything\" mean a log file nobody's ever actually reviewed.\n\nWe built our own architecture around ISO27001 and SOC2 Type 2 specifically because these questions come up in nearly every serious enterprise evaluation, and a platform that can't answer them precisely, not just reassuringly, shouldn't be trusted with genuinely sensitive partner and deal data.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Simon Van Den Hende",
+    "role": "Co-Founder, CPO & Head of AI",
+    "photo": "",
+    "body": "Channel conflict kills more partner deals quietly than any competitor does. And most programs don't have a real answer for it until a deal's already blown up.\n\nThe instinct is to write a conflict policy and hope it holds. That rarely works, because the actual conflict almost never happens in the way the policy anticipated. Two partners working the same account without knowing it. A direct sales rep chasing a lead a reseller already registered weeks earlier.\n\nWhat actually prevents this isn't a better-written policy. It's real-time visibility that surfaces the overlap before either side has invested real time in a deal that was always going to collide.\n\nWe built deal registration specifically to solve this at the moment it matters, the instant a deal's registered, not after a rep has already burned three weeks building a relationship a partner already had a head start on.\n\nPolicy documents feel like they solve channel conflict. What actually solves it is making the conflict visible early enough that a human can make a fair call before either side feels like they've been wronged.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ruben Bellaert",
+    "role": "Growth",
+    "photo": "",
+    "body": "Partnership strategy in 2026 isn't about handshakes anymore. It's operating discipline.\n\nI wrote about this on the blog recently, and the reaction surprised me a little, people expected a warmer, more relationship-first take given how social this job actually is day to day.\n\nHere's the thing though: the relationship is the starting point, not the strategy. A real partnership strategy needs a clear objective it's actually tied to, not a vague sense that partnerships are good. It needs partners evaluated for genuine complementary capability, not just goodwill. Roles and responsibilities defined before the first deal, not negotiated awkwardly mid-cycle. And shared KPIs both sides actually manage to, not a one-sided scorecard one company quietly keeps to itself.\n\nRun the whole motion from the CRM, and you can track activity, inspect pipeline, and course-correct fast instead of finding out something's broken at the quarterly review.\n\nI still believe relationships are the actual engine underneath all of this. I've just stopped pretending the engine runs without any operating discipline around it. The warmest relationship in the world still stalls without a repeatable system behind it.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ruben Bellaert",
+    "role": "Growth",
+    "photo": "",
+    "body": "We just landed in San Francisco for RSA Conference. Booth 5380, if you're around.\n\nI keep getting the same question walking the floor: why is cybersecurity specifically going channel-first so fast right now.\n\nMy honest read, from actually being in these conversations all week: security buyers trust a recommendation from someone who already has their environment mapped, an MSP, a systems integrator, a trusted reseller, far more than they trust a vendor's own sales team cold-calling with a pitch. That trust deficit for direct outreach is worse in security than almost any other category, because the buyer's entire job is being skeptical of unsolicited claims.\n\nThe fastest growing security vendors I've talked to this week aren't fighting that. They're building their entire go-to-market around it, treating channel partners as the actual trust layer between the product and a genuinely skeptical buyer.\n\nIf you're at RSA and want to talk partnership strategy in security specifically, or just want to hear Stijn's genuinely unhinged conference jokes in person, swing by the booth or drop me a message. Always up for a coffee somewhere in SF.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ruben Bellaert",
+    "role": "Growth",
+    "photo": "",
+    "body": "I'm naturally social. I'll say that plainly because it's the actual reason I ended up in partnerships instead of somewhere else in this industry.\n\nI thrive on the version of work that happens through a warm introduction, a spontaneous conversation at a conference, or just collaborating inside a shared space with someone I haven't fully met yet. Most of the actual skill in this job, I've come to believe, has almost nothing to do with the technical mechanics of a partner program and almost everything to do with whether people genuinely want to keep talking to you.\n\nThat's a slightly uncomfortable thing to admit in a job that also requires real operating rigor, CRM discipline, KPI tracking, structured onboarding. The two things aren't actually in tension, even though they can feel that way some weeks.\n\nWhat I've learned is that the operating discipline exists to protect the relationships, not replace them. A well-run partner program with clean CRM data and clear KPIs is what lets the actual human relationship stay the relationship, rather than getting buried under manual admin work nobody enjoys.\n\nI'd rather be the person people want to grab a coffee with at a conference than the person with the tightest spreadsheet. Turns out, in this job, you genuinely get to be both.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "G\u00e9raldine Vander Stichele",
+    "role": "Growth",
+    "photo": "",
+    "body": "A prospect asked me this week: \"what's the weakness of a PRM?\"\n\nTough question when you're the one selling one.\n\nThe honest answer is simpler than I expected it to feel in the moment: every PRM today requires partners to log into a portal to register a deal, ask a question, or refer a new client. That friction is the single biggest reason partner portals go unused.\n\nOur whole bet has been off-portal collaboration. Meet partners where they already work, not where we'd prefer them to log in.\n\nI gave that answer plainly, no deflection, and the prospect actually leaned in more after hearing it, not less. That's the real lesson buried in the question. A buyer asking about a weakness usually already suspects the answer. Confirming it honestly, rather than spinning it, is what actually builds the trust that gets the rest of the pitch a fair hearing.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "G\u00e9raldine Vander Stichele",
+    "role": "Growth",
+    "photo": "",
+    "body": "Great partner lifecycle management comes down to four things, and I wrote about this in detail on our blog recently: picking the right partners, starting them fast, keeping them focused, and measuring what matters.\n\nMost programs get the first part wrong before anything else has a chance to go right. Define an ideal partner profile clearly, run a repeatable recruitment motion against it, and you avoid the slow leak of onboarding partners who were never actually going to be a fit.\n\nFront-load training and sales tools instead of drip-feeding them over months. A partner who's ready to sell in week two closes meaningfully faster than one still waiting on materials in month two.\n\nUse shared KPIs, ones both sides actually see and manage to, not a private scorecard one side keeps to itself.\n\nAnd treat support as ongoing, not a one-time onboarding event. Run regular reviews to actually decide, honestly, whether to renew, expand, or sunset a relationship, rather than letting it drift indefinitely on autopilot.\n\nA CRM-first PRM keeps this whole lifecycle visible to sales, RevOps, and leadership at once. No separate portal nobody else on the team ever actually opens.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "G\u00e9raldine Vander Stichele",
+    "role": "Growth",
+    "photo": "",
+    "body": "I'm a high-energy, sports-obsessed foodie. Triathlon on the weekend, hockey during the week, always looking for the next challenge, whatever form it takes.\n\nPeople sometimes ask if that competitive streak shows up in how I actually run sales. Honestly, yes, but not in the way people usually assume.\n\nIt's not about closing harder or pushing faster. Competing in a triathlon teaches you something more specific: pacing. You don't win by sprinting the first leg and hoping the rest holds together. You win by knowing exactly how much you can spend right now without wrecking the next stretch.\n\nI run partner relationships the same way. The instinct to push every deal to close immediately, to treat every quarter like a sprint, burns out both the rep and the partner relationship faster than it actually accelerates revenue. Real partner-led growth has a pace to it, front-load the right effort at onboarding, hold steady through the middle stretch, and know exactly when to push at the end.\n\nI still love the sprint finish. I've just learned, the hard way, in both triathlons and quota, that you only get to have a good one if you paced the rest of the race honestly.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Anne-Sophie Maenhout",
+    "role": "SaaS Sales Leader | Coach at Heart | GTM & EMEA Growth",
+    "photo": "",
+    "body": "Partner sales in 2026 needs an actual operating model, not a cadence borrowed from direct sales and quietly relabeled.\n\nI wrote about this recently, and the core argument is simple: a direct sales cadence assumes you control the entire motion, your rep, your timeline, your follow-up. Partner sales hands half of that control to someone outside your organization, running on their own priorities, their own calendar, their own relationship with the end customer.\n\nTreating partner deals with a direct sales cadence, same follow-up schedule, same forecasting assumptions, same escalation pattern, misreads that fundamental difference. A partner deal needs a rhythm built around visibility into someone else's motion, not control over your own.\n\nWhat actually works: regular, predictable check-ins that don't feel like surveillance, clear escalation paths for when a partner deal genuinely needs your team's help, and forecasting that accounts honestly for the fact that a partner's pipeline moves on their timeline, not yours.\n\nMost partner sales strategies fail quietly, not because the partnership itself was wrong, but because the operating model underneath it was borrowed from a completely different kind of sales motion.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Anne-Sophie Maenhout",
+    "role": "SaaS Sales Leader | Coach at Heart | GTM & EMEA Growth",
+    "photo": "",
+    "body": "I coach as much as I lead. Both jobs, done well, come down to the same underlying skill: asking a better question instead of handing over a faster answer.\n\nA rep comes to me stuck on a stalled deal, wanting me to tell them what to do next. The easy move is giving them the answer, it's faster, it feels helpful in the moment, and it gets the immediate problem solved. It also teaches them, subtly, to come back to me next time instead of building their own judgment for the next stalled deal.\n\nWhat actually builds a stronger team is the slower version: asking what they think is actually happening in that deal, what they've already tried, what they're avoiding asking the partner directly. Most of the time, by the third question, they've already found their own answer, one they'll trust more, and remember longer, than anything I could have just told them outright.\n\nI've had to unlearn my own instinct to just solve things quickly more than once. Coaching well is genuinely less efficient in the short term than directing. It's the only version that actually compounds into a stronger team over the following quarters.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Anne-Sophie Maenhout",
+    "role": "SaaS Sales Leader | Coach at Heart | GTM & EMEA Growth",
+    "photo": "",
+    "body": "Most channel incentive programs I've evaluated make the same mistake: rewarding activity instead of outcome.\n\nA partner gets recognized, or paid, for registering a deal, not for actually closing one. That's an understandable design choice, activity is easier to measure and reward quickly, and it quietly trains partners to optimize for the wrong number.\n\nThe programs that actually drive real partner-sourced revenue tie incentives to outcomes further down the funnel, closed revenue specifically, not just registered pipeline, and combine that with genuine recognition, not just money. A tiered structure that lets a partner visibly \"level up\" does something a flat commission rate never quite manages: it makes the relationship feel like a real partnership with status attached, not a transactional payout for activity.\n\nDeal registration protection matters too, more than most programs give it credit for. A partner who knows their registered deal is genuinely protected invests real effort into it. One who's watched a deal get poached internally once learns, fast, to stop bothering.\n\nIncentive design is quieter work than most of partner sales. Get it wrong and no amount of relationship-building fixes the trust it costs.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Stijn Provoost",
+    "role": "Marketing",
+    "photo": "",
+    "body": "A SPIFF program should be embarrassingly simple. One goal. One reward. One clear trigger.\n\nI wrote a full guide on this recently, and the thing that surprised me writing it is how often programs fail from being too clever, not too simple. A SPIFF stacking three conditions, tiered rewards, multiple qualifying actions, sounds more sophisticated on paper. In practice, a partner rep has to actually understand it fast enough to change their behavior this week, not next quarter once someone's explained the rules twice.\n\nUsed well, a SPIFF turns a slow quarter or a stalled pipeline into a real burst of activity. Used poorly, stacked, vague, or announced too late to actually shift behavior, it becomes an expensive distraction that partners quietly ignore after the first confusing cycle.\n\nThe best SPIFFs I've seen tie directly to one specific, badly-needed action: close deals in a new product line, move stalled opportunities forward, break into a new market segment. Announce it clearly, automate the tracking so nobody's chasing a spreadsheet to confirm a payout, and keep it short enough that it still feels urgent.\n\nSimple isn't the boring version of a SPIFF program. It's the only version that actually works.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Stijn Provoost",
+    "role": "Marketing",
+    "photo": "",
+    "body": "I joined Introw a few months ago, and I'm already deep into some genuinely tough calls, the kind you don't expect to be making this early.\n\nWhich campaigns actually deserve budget when three ideas all look reasonable on paper. Whether a piece of content is genuinely useful to a partner manager or just useful-sounding in a brainstorm. How much of my own instinct to trust versus how much data I should wait for before I've even had a full quarter to gather it.\n\nNobody warns you how much of early-stage marketing is making a real call with incomplete information, quickly, and living with it before you've built enough pattern recognition to feel confident doing it.\n\nWhat's actually helped isn't a framework. It's the specific culture here, people who'll tell you directly when an idea isn't working instead of letting you find out three weeks later once real budget's already gone into it.\n\nI'd rather be making these calls a few months in, uncomfortable as it is, than waiting until I felt fully ready. That feeling, from what everyone here tells me, doesn't actually arrive on any predictable schedule anyway.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Stijn Provoost",
+    "role": "Marketing",
+    "photo": "",
+    "body": "Nearbound marketing gets talked about as a trend right now. That framing undersells what's actually happening underneath it.\n\nThe core idea: use partner signals, who's already engaging with a partner, what accounts show up in shared pipeline, to prioritize which prospects to go after and how to approach them, instead of treating every account cold, from zero context, the way traditional outbound does.\n\nWhat makes this genuinely different from a rebranded ABM strategy is the source of the signal. ABM typically ranks accounts by firmographic fit, size, industry, budget signals inferred from public data. Nearbound ranks by actual, existing relationship proximity: does this account already trust one of your partners, is there a warm door already half open that a cold outbound sequence would have to build from nothing.\n\nWarm beats cold, obviously. What's less obvious is how much faster a nearbound-sourced conversation actually moves once it starts, because the trust work that normally consumes the first several touches has already happened somewhere else, through a relationship you didn't have to build yourself.\n\nI don't think nearbound replaces outbound entirely. I do think most marketing teams are still prioritizing accounts as if partner data doesn't exist, and that's a genuinely expensive blind spot to keep carrying.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Laurens Lavaert",
+    "role": "Co-Founder & CTO",
+    "photo": "",
+    "body": "Before Introw, I helped build Chatlayer and Metamaze. Two very different AI products, same underlying lesson that shaped how I approach building Introw now.\n\nChatlayer was a conversational AI platform, useful, technically solid, and genuinely hard for the average business user to actually configure without real technical hand-holding. Metamaze, an intelligent document processing product, hit the opposite problem: the AI itself worked well, but getting it truly embedded into a customer's actual daily workflow, not just a demo, took considerably longer than anyone wanted to admit early on.\n\nBoth taught me the same thing from two different directions: a genuinely capable AI product still fails commercially if the path to actually using it day to day is unclear or requires more technical comfort than your actual buyer has.\n\nBuilding Introw, that lesson shaped a deliberate decision early: partners don't need a login. Not because it's a clever growth hack, but because every extra step between \"this tool could help me\" and \"I'm actually using it\" is exactly where Chatlayer and Metamaze both lost real adoption, however good the underlying technology was.\n\nA decade in B2B SaaS mostly taught me one thing, repeated across different products: the technology being genuinely good is the entry fee, not the differentiator. The differentiator is how little friction sits between someone needing it and actually using it.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Laurens Lavaert",
+    "role": "Co-Founder & CTO",
+    "photo": "",
+    "body": "A referral partner program sounds simple until you're actually running one at scale. I wrote a full guide on this, and the part most teams get wrong isn't the incentive structure. It's the handoff.\n\nA referral comes in. Who owns it next: the partner who sent it, or the sales rep who picks it up. If that's ambiguous even once, in a way the referring partner actually notices, trust in the entire program erodes fast, because the partner's real fear was always that their lead gets absorbed into a black box with no visibility into what happened next.\n\nWhat actually works: automated, real-time updates back to the referring partner the moment their referral moves stage, without requiring them to log into anything to check. That single design choice, visibility without friction, is the difference between a referral partner who keeps sending leads and one who quietly stops after their first referral disappears into a system they can't see into.\n\nThe incentive matters less than most programs assume. A partner who trusts the system will refer for a modest reward. A partner who's watched one lead vanish without explanation won't refer again for any reward at all.\n\nBuild the visibility first. The incentive structure is the easy part once that trust actually exists.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Laurens Lavaert",
+    "role": "Co-Founder & CTO",
+    "photo": "",
+    "body": "Outside of work, I'm a sim racing and skiing enthusiast, and a father of a daughter with a son on the way. I mention this because the sim racing part actually taught me something directly useful about how I review code now.\n\nSim racing rewards a very specific kind of discipline: shaving half a second off a lap isn't about one dramatic change. It's dozens of tiny, almost invisible adjustments, braking a fraction later into one corner, carrying slightly more speed through another, compounding into a real time difference nobody watching casually would ever notice individually.\n\nReviewing our own codebase, I catch myself applying the same instinct. The genuinely dangerous bugs are rarely the dramatic, obvious ones, those get caught fast. It's the small, quiet inefficiencies, a slightly inefficient query here, a redundant check there, that compound the same way lap time does, invisible individually, real in aggregate once you're running at genuine production scale.\n\nBecoming a father changed the equation too, in a more practical way: I have measurably less unstructured time to lose to inefficient debugging now, which has made me considerably more disciplined about catching these small things early rather than letting them accumulate.\n\nI don't think you need to be a sim racer to build this instinct. I do think whatever teaches you to actually value the invisible, compounding improvements over the dramatic obvious ones is worth keeping close, in code and everywhere else.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Wouter Moyaert",
+    "role": "Head of Product",
+    "photo": "",
+    "body": "I left Storyblok after four fulfilling years to join Introw. People ask what actually made that jump feel right, given Storyblok was a genuinely strong place to be.\n\nThe honest answer: I wanted to build product at a company small enough that a decision I made on a Tuesday could ship by Thursday, not queue behind three other teams' roadmaps first. Storyblok taught me an enormous amount about building product at real scale, with real process discipline behind every decision. It also meant the distance between an idea and a shipped feature had grown, naturally, as the company matured.\n\nIntrow, when I joined, still had that immediacy. An idea in a product review could genuinely be live for real customers within the week. That speed isn't sustainable forever, and I know it'll change as we scale the same way Storyblok's did. Right now, though, it's exactly the kind of environment I actually wanted to be building in.\n\nFour years somewhere teaches you real discipline. Joining somewhere earlier-stage afterward means you get to apply that discipline at a speed you'd genuinely missed. That specific combination, hard-won process instincts plus room to move fast again, has made me a considerably better product lead than either experience alone would have.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Wouter Moyaert",
+    "role": "Head of Product",
+    "photo": "",
+    "body": "How do you use AI in partnerships without losing the actual human relationship underneath it? Beth Beese at Loopio said something recently that's stuck with me on exactly this.\n\nThe instinct with AI in a relationship-driven function like partnerships is to worry it'll flatten everything into automated, impersonal touches. That fear is real and also slightly misdirected. The risk isn't AI touching the relationship. It's AI touching the wrong parts of it.\n\nAnswering a routine partner question at 11pm, pulling engagement data before a QBR, flagging a deal that's gone quiet, none of that was ever the actual relationship. It was the administrative overhead sitting in front of the relationship, consuming hours that should have gone toward an actual conversation instead.\n\nWhat we've built our AI agent around specifically is removing that overhead, not replacing the moments that actually matter, a genuine strategy conversation, a real negotiation, the trust-building that happens over a coffee at a conference, not a chatbot.\n\nThe teams getting this wrong are the ones automating the actual conversation. The teams getting it right are automating everything standing between a partner manager and having more of those conversations, not fewer.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Wouter Moyaert",
+    "role": "Head of Product",
+    "photo": "",
+    "body": "We just launched our agentic Slack and Teams bot. Partner managers can now tag @Introw directly in a channel they're already in, no separate tool to open, no login to remember.\n\nI want to talk about the specific decision behind this, because it wasn't obvious internally at first.\n\nThe easy version of this feature would have been building a better standalone dashboard, more data, cleaner visuals, genuinely useful information. We built that too, at various points. What we noticed, watching actual usage, is that a genuinely useful dashboard sitting in a separate tool still gets checked less often than information delivered directly inside a tool someone's already open all day.\n\nSlack and Teams aren't glamorous integration targets. They're also where partner managers actually spend their working hours, tagging, threading, asking quick questions. Meeting that reality, rather than building one more destination and hoping people develop a new habit of visiting it, is the actual product philosophy behind almost everything we've shipped this year.\n\nThe best feature isn't always the most sophisticated one. Sometimes it's just the one that shows up exactly where someone already is.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ad\u00e8le Coolens",
+    "role": "Partner & Customer Marketing",
+    "photo": "",
+    "body": "Headless partnerships run your partner program where work already happens, Claude, Slack, Teams, your CRM, with AI agents handling the mechanical work.\n\nI wrote our featured piece on this recently, and the core idea is simpler than the term makes it sound: a portal was never actually the point. It was the only interface available when PRM software first got built. Partners didn't want a portal. They wanted their questions answered and their deals tracked, and a portal was just the delivery mechanism available at the time.\n\nTake that constraint away, and the actual program can live inside whatever tool a partner already has open. A partner manager preparing for a QBR can ask an AI agent for pipeline analysis and goal tracking directly, without opening a separate dashboard. A partner can register a deal by tagging a bot in Slack instead of remembering a login they use twice a quarter.\n\nNone of this replaces the strategic side of partnerships, the actual relationship, the trust-building, the judgment calls. It replaces the portal, which was never that in the first place, just the container everyone assumed the work had to live inside.\n\nMy honest bet is that the next few years of PRM will be less about better portals and more about programs that don't require one at all.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ad\u00e8le Coolens",
+    "role": "Partner & Customer Marketing",
+    "photo": "",
+    "body": "We ran a masterclass with Martin Scholz on modern B2B SaaS partnerships, and I wrote up what we learned. One thing he said has stuck with me since, more than anything else from that conversation.\n\nMost partnership teams measure success by how many partners they've signed. Martin's point was blunt: a signed partner who never activates isn't a success metric, it's a liability quietly sitting on your books, consuming account management time for zero return.\n\nThe uncomfortable follow-up question he pushed us to actually sit with: how many of your currently \"active\" partners have you honestly evaluated for whether they should still be active at all. Most teams, ourselves included at the time, hadn't run that evaluation in months.\n\nWhat changed after that conversation wasn't a new tool. It was a genuine willingness to sunset partnerships that weren't working, rather than letting the total partner count keep climbing as a vanity number nobody was actually interrogating.\n\nThat's the actual discipline most partnership teams are missing, not more partners, a more honest, ongoing evaluation of the ones already signed.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Ad\u00e8le Coolens",
+    "role": "Partner & Customer Marketing",
+    "photo": "",
+    "body": "I started in ISV partnerships specifically, technology partners integrating with a platform, and I want to name the mistake I see most often here, because it's different from the mistake in reseller or referral partnerships.\n\nAn ISV partnership gets treated as done once the integration itself ships. Technical work complete, announcement posted, box checked.\n\nThe integration shipping is the start of the partnership, not the conclusion of it. A technically excellent integration that nobody's actively driving pipeline through is just a feature sitting quietly in an app marketplace, doing nothing for either company's actual revenue.\n\nWhat actually turns an ISV integration into a real revenue channel: co-marketing that goes beyond a single launch announcement, sales enablement so both teams' reps can actually speak credibly about the joint value, and genuine account mapping to find where the overlap in customer bases creates a real, specific opportunity worth pursuing together.\n\nI've watched genuinely well-built integrations sit almost unused for a year, purely because everyone treated the shipping moment as the finish line instead of the actual starting point of the partnership doing real commercial work.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Luna Cornil",
+    "role": "Brand & Marketing",
+    "photo": "",
+    "body": "I started in digital design and branding. Somehow ended up in the middle where brand, product, and marketing all meet, which is a stranger career path than it sounds when you're actually living it week to week.\n\nI like making things look good, make sense, and tell the right story, in that order most of the time, though not always. What I didn't expect moving from pure branding into this hybrid role is how often those three goals genuinely pull against each other, not just in theory.\n\nA feature that makes complete sense from a product logic standpoint sometimes tells the wrong story if you launch it without the right framing. A visual that looks genuinely great in isolation sometimes undercuts a message it's meant to be reinforcing, because the polish draws attention away from the actual point.\n\nThe actual skill I've built in this in-between seat isn't mastery of any one discipline. It's a fast instinct for which of the three, look, sense, story, needs to lead on a given project, and which two need to bend around it this time.\n\nI don't think that instinct is teachable from a single job description. It's built slowly, from enough projects where getting the priority order wrong taught you exactly what it costs.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Luna Cornil",
+    "role": "Brand & Marketing",
+    "photo": "",
+    "body": "How do you use AI for partner engagement without losing the human touch? I wrote a full piece on this, and the honest starting point is admitting the fear is legitimate, not something to wave away.\n\nPartner engagement has always run on genuine human trust, a rep who remembers a partner's specific situation, a relationship built over more than one transactional touchpoint. AI applied carelessly here doesn't just risk feeling impersonal. It risks actively damaging trust that took real time to build.\n\nWhat actually works, from what we've seen across our own customers: use AI specifically for the moments where speed matters more than personal warmth, answering a routine question at midnight, surfacing engagement data before a call, and protect the moments where warmth is the entire point, a genuine check-in, a real negotiation, a celebration of a partner's first big win.\n\nThe mistake isn't using AI in partner engagement. It's applying it uniformly, without distinguishing which specific moments in the relationship actually need a human's full attention and which ones were just administrative overhead wearing a relationship costume.\n\nBrand and trust are, in the end, the same asset in partnerships. Protect the moments that build both, and let AI handle the rest.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Luna Cornil",
+    "role": "Brand & Marketing",
+    "photo": "",
+    "body": "A white-label partner program lets another company sell your product under their own brand. I wrote a practical guide on this, and the part most teams underestimate isn't the technical setup. It's the brand guardrails.\n\nHanding your product to a partner to resell under their own name means giving up direct control over how it's presented, while still being fully responsible for how it actually performs. That tension doesn't resolve itself. It has to be designed for explicitly, from day one.\n\nClear brand guidelines matter, obviously, but the more important piece is building genuine trust with the partner reselling you, trust that they'll represent the product accurately even when you're not in the room to catch a misstep before a customer sees it.\n\nThe white-label programs that hold up long term aren't the ones with the strictest brand police. They're the ones where the partner genuinely understands the product well enough, through real enablement, not just a style guide, to represent it accurately because they actually get it, not because a contract clause says they have to.\n\nBrand control in a white-label program isn't really about restriction. It's about investing enough in a partner's actual understanding that restriction becomes mostly unnecessary.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Joyce Wederholdt",
+    "role": "Account Manager",
+    "photo": "",
+    "body": "I wrote a full guide on partner integration strategy recently, and the mistake I see most often has nothing to do with the technical integration itself.\n\nCompanies plan the integration, the API work, the data sync, in real detail. They rarely plan, with the same rigor, how a customer actually discovers that the integration exists and what to actually do with it once they have.\n\nA technically flawless integration between two platforms that nobody promotes internally, that never shows up in onboarding, that sales reps don't even know to mention, delivers close to zero of the value it was built for. The integration existing and the integration being adopted are two completely separate projects, and most teams only fully staff the first one.\n\nWhat I push teams toward now: treat the go-to-market plan for an integration with the same seriousness as the technical build plan, before either one ships. Who tells existing customers this exists. Which team owns promoting it. What does success actually look like six months out, not just at launch week.\n\nThe technical work is usually the easier half, honestly. Getting people to actually use what you built is the part that determines whether the whole integration was worth the engineering time in the first place.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Joyce Wederholdt",
+    "role": "Account Manager",
+    "photo": "",
+    "body": "I lead cross-functional projects across global tech companies, SMBs, and startups now, and the biggest adjustment moving between those environments wasn't the work itself. It was how differently \"done\" gets defined at each size.\n\nAt a global tech company, done means every stakeholder has signed off, every edge case documented, every risk mitigated before anything ships. At a startup, done often means shipped well enough to learn something real from actual usage, with the expectation that half of it gets rebuilt within a month anyway.\n\nNeither definition is wrong. Applying the wrong one to the wrong environment is where I've watched projects genuinely struggle, a startup team over-engineering a first version because someone brought enterprise instincts to a stage that didn't need them yet, or an enterprise team shipping something too rough for a customer base that expected a much higher bar.\n\nI try to ask, explicitly, at the start of every project now: what does done actually mean here, specifically, at this company's current stage, not what it meant at the last place I worked. That question alone has saved more wasted effort than any process framework I've adopted since.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Joyce Wederholdt",
+    "role": "Account Manager",
+    "photo": "",
+    "body": "I'm goal-oriented, and I genuinely thrive where data, strategy, and execution meet. I also volunteer on advisory boards for entrepreneurial student organizations, mentoring people earlier in their careers than I am in mine.\n\nPeople sometimes ask why I make time for that alongside a demanding account management role. The honest answer is that mentoring students has made me measurably better at my actual job, not just a nice thing I do on the side.\n\nExplaining a strategic decision to someone with zero industry context forces a kind of clarity that explaining it to a peer never quite requires. If I can't make a student genuinely understand why a partner program's structure matters, in plain language, with no shared assumptions to lean on, I usually discover I hadn't fully understood the reasoning myself, just absorbed it as received wisdom from somewhere.\n\nThat habit, explaining things simply enough for someone with no context to actually follow, has made my own internal stakeholder conversations sharper too. Most people I work with day to day have more context than a student, but the discipline of not assuming any of it still improves how clearly I actually communicate.\n\nGiving back to the next generation of entrepreneurs, it turns out, gives back to my own thinking just as directly.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Sara De Meurichy",
+    "role": "Growth",
+    "photo": "",
+    "body": "I wrote about partner enablement best practices recently, from strategy to actual results, and the gap I kept running into researching it was between what teams say they do and what partners actually experience.\n\nMost teams describe their enablement program as comprehensive: onboarding materials, sales decks, training sessions, a resource library. Ask the partners themselves, and the honest answer is often that they used the onboarding materials once, never opened the resource library again, and learned everything that actually mattered from one good conversation with their account manager.\n\nThat gap matters because it tells you where the real enablement value is actually sitting, and it's rarely in the volume of content produced. It's in whether a partner has a direct, responsive relationship with someone on your team who'll answer a specific question quickly, rather than pointing them back to a document they've already read.\n\nContent still matters, it just isn't the actual enablement. It's the backup for when the relationship-based answer isn't immediately available. Building a genuinely strong enablement program means investing real time in the relationship layer first, and treating the resource library as support for that, not a replacement for it.\n\nMost programs have this backwards, and it shows up directly in how little of their own content partners can actually recall using.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Sara De Meurichy",
+    "role": "Growth",
+    "photo": "",
+    "body": "I'm early in my role here, still building out our channel, and I want to talk about the actual first weeks honestly rather than the polished version.\n\nNobody hands you a fully-formed partner list on day one at an early-stage partnerships team. You're building the actual pipeline of who to even talk to, at the same time you're learning the product deeply enough to represent it credibly in those first conversations.\n\nI've spent more time than I expected just listening, sitting in on calls other team members were already running, reading through the blog content Andreas, Ad\u00e8le, and G\u00e9raldine have already written, to actually understand the positioning before I start repeating it in my own words to a prospective partner.\n\nThat felt slow some days, watching colleagues who've been here longer move faster through their own pipelines while I was still absorbing context. I'd rather take the slower, more thorough route now than represent something to a partner I don't genuinely understand yet, and have to walk it back later once they've already formed an impression.\n\nEarly days in a new partnerships role are less about closing fast and more about earning the right to be trusted with the actual pitch. I'm still in that stretch, and that's exactly where I should be right now.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Sara De Meurichy",
+    "role": "Growth",
+    "photo": "",
+    "body": "Partner performance incentives get designed, most often, around what's easy to pay out, a flat commission, a simple rebate. That default undersells what actually motivates a genuinely good partner long term.\n\nMoney matters, obviously, and I'm not arguing otherwise. What I've noticed, watching which incentives actually change partner behavior versus which ones get collected passively without shifting effort at all, is that non-monetary levers, recognition, early access, a genuine tier upgrade with real status attached, often move a partner's actual prioritization more than an equivalent dollar amount would.\n\nA partner juggling several vendor relationships allocates real effort based on more than pure math. Feeling genuinely valued by one vendor, recognized publicly, given early access to a new feature before competitors, creates a kind of loyalty a rebate check alone doesn't build.\n\nThe strongest incentive structures I've seen combine both deliberately: monetary rewards tied to measurable outcomes, and non-monetary recognition that makes the relationship feel like an actual partnership, not a transactional payout schedule.\n\nMoney gets a partner's attention. Recognition is what actually earns their priority when they're deciding which vendor's opportunity to chase first this week.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Lorenz Bogaert",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "I run StarApps, a Ghent-based startup studio, and Introw is one of the companies we've helped build from idea to where it is now. People sometimes assume a studio's job ends once a company launches. It really doesn't, at least not the way we run it.\n\nThe actual value a studio provides in year one looks nothing like the value it provides by year three, if it's doing its job right. Early on, it's genuinely hands-on: helping shape the first product decisions, making early introductions, sometimes literally sitting in the room for the first customer calls. By the time a company like Introw has fifteen people and real customers, the studio's role has to shrink deliberately, or it becomes a crutch the founders lean on instead of building their own judgment.\n\nWatching Andreas, Simon, and Laurens build Introw specifically, the moment that mattered most wasn't anything StarApps did directly. It was watching them stop needing us for decisions they'd have asked us about a year earlier.\n\nThat's the actual measure of a good studio investment, in my experience. Not how much you helped at the start. How quickly the founders genuinely outgrew needing you to.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Lorenz Bogaert",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "Building digital products from idea to exit, more than once now, teaches you a specific pattern that's hard to see clearly the first time through and impossible to miss by the third.\n\nThe moment a founding team stops asking \"should we build this\" and starts asking \"should we still be building this\" is almost always later than it should be. Momentum is a genuinely powerful thing to walk away from once a team's put real months into something, even after the signal that it's not working has become fairly obvious to anyone looking from outside.\n\nWatching this pattern across several companies now, the founders who cut losses fastest weren't the most disciplined people in the room. They were the ones who'd built a specific habit of asking the \"should we still\" question on a fixed schedule, not waiting for a crisis to force it.\n\nI try to bring that same discipline into how I evaluate the companies I help build now, Introw included. Not waiting for an obvious failure signal to reconsider a bet. Building the habit of asking the harder question on purpose, on a schedule, before momentum alone makes the answer harder to hear honestly.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Lorenz Bogaert",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "Every founding team we back through StarApps gets the same honest warning early: the studio's help is a loan, not a permanent feature of how the company runs.\n\nI say this directly because the alternative, letting a founding team quietly lean on the studio indefinitely for decisions they should be building their own muscle for, feels supportive in year one and becomes a genuine weakness by year three. A company that's still routing its hardest calls through its studio backers long after it has real customers and real revenue has a dependency problem wearing a support relationship's clothing.\n\nThe founding teams I respect most are the ones who start pushing back on studio input earlier than expected, not out of arrogance, but because they've genuinely built enough of their own judgment to trust it over ours in specific situations.\n\nWatching Introw specifically, that shift happened faster than it does with most companies we've backed. That's a real signal about the team, not just the market they're in.\n\nA good studio relationship should feel less necessary every single quarter, by design. If it doesn't, something's actually gone wrong, even if it doesn't feel that way from inside the comfort of the relationship.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Nicolas Van Eenaeme",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "I've spent my career creating, running, and funding startups, and one specific lesson from the funding side has shaped how I evaluate a founding team more than any pitch deck ever has.\n\nEarly on, I looked mostly at the idea, was the market big enough, was the product genuinely differentiated. I've since learned that the idea, at the earliest stage, is close to the least predictive thing in the room. Most first ideas change substantially within the first year anyway, sometimes multiple times.\n\nWhat actually predicts whether a team's worth backing is how they handle the moment their first idea turns out to be wrong. Do they defend it past the point the evidence stopped supporting it, or do they genuinely update, fast, without the ego cost most founders quietly carry into that moment.\n\nIntrow's own path is a real example of this. The founding team's original idea, before Introw as it exists now, wasn't what they eventually built. What made the bet worth backing wasn't that first idea being right. It was watching how quickly and honestly they moved once it became clear it wasn't.\n\nI'd rather fund a team that's proven they can be wrong well than one whose current idea just happens to sound impressive today.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Nicolas Van Eenaeme",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "People sometimes call the group I've built companies alongside the \"Netlog mafia,\" a reference to an earlier company several of us were part of. I understand why the label sticks. It slightly misses what's actually useful about it.\n\nThe value isn't nostalgia for one company we all happened to work at once. It's that a group of people who've genuinely seen each other operate under real pressure, not just socially, but through actual hard decisions with real consequences, develop a specific kind of trust that's difficult to build any other way. You already know how someone reacts when a plan falls apart, because you watched it happen once already, years earlier, at a different company entirely.\n\nThat trust shows up concretely when we back something like Introw through StarApps. Decisions that would normally require weeks of due diligence between strangers move faster, not because we're being careless, but because a genuine track record of watching someone operate under pressure is a kind of diligence itself, already done, over years, before the first check is ever discussed.\n\nI don't think shared history alone should be enough to back someone. I do think it's a real, underrated signal, and dismissing it as just nostalgia misses why it's actually useful.",
+    "type": "standard",
+    "featured": false
+  },
+  {
+    "name": "Nicolas Van Eenaeme",
+    "role": "Co-Founding Partner",
+    "photo": "",
+    "body": "A founder asked me recently what actually changed between funding their first company and funding their fourth. My honest answer surprised them: I've gotten considerably more comfortable saying no quickly.\n\nEarly in funding startups, every meeting felt like it deserved a long, careful evaluation, out of a genuine fear of missing something real by moving too fast. What I've learned since is that a slow no costs a founder something real too, weeks of their attention spent on a conversation that was never going to end in a check, when that time could have gone toward a funding source actually likely to say yes.\n\nI try now to reach a genuine, honest answer, yes or no, within the first real conversation, rather than stringing out a maybe across several polite follow-up calls that were never actually going anywhere.\n\nThat speed isn't about being less careful. It's about being honest earlier, which respects a founder's actual time considerably more than a slow, cushioned no ever did.\n\nBacking Introw was, notably, one of the faster yeses in my own career. Sometimes the speed of a good decision is itself part of the signal that it's the right one.",
+    "type": "standard",
+    "featured": false
+  }
+]
