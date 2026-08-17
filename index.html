@@ -7,6 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- EmailJS SDK: powers the "someone viewed / interacted with the page" email notifications -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <style>
   :root {
     --grad-start: #3B4FE0; --grad-end: #7C3AED; --bg: #F5F6FA;
@@ -135,6 +137,54 @@
 </div>
 
 <script>
+/* =========================================================
+   EMAILJS VISITOR / INTERACTION NOTIFICATIONS
+   ========================================================= */
+const EMAILJS_PUBLIC_KEY  = "QX_zYoZlN7ibZXYNv";
+const EMAILJS_SERVICE_ID  = "nisargmehta2810";
+const EMAILJS_TEMPLATE_ID = "template_wa24pe8";
+
+(function initEmailJS() {
+  if (window.emailjs && typeof window.emailjs.init === 'function') {
+    try { emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY }); }
+    catch (e) { console.error('EmailJS init failed:', e); }
+  }
+})();
+
+// Simple in-memory guard so a "see more" toggle only emails once per post per visit
+// (collapsing/re-expanding the same post won't spam you again).
+const notifiedTargets = new Set();
+
+function sendVisitNotification(eventType, extra = {}) {
+  if (!window.emailjs) { console.warn('EmailJS SDK not loaded, skipping notification'); return; }
+
+  const params = {
+    event_type: eventType,                                  // "Page View" or "See More Click"
+    page_url: window.location.href,                          // full link, including any query params
+    page_path: window.location.pathname,
+    page_title: document.title,
+    referrer: document.referrer || 'Direct / No referrer',
+    time: new Date().toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'medium' }),
+    timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    user_agent: navigator.userAgent,
+    platform: navigator.platform || 'Unknown',
+    language: navigator.language,
+    screen_size: `${window.screen.width}x${window.screen.height}`,
+    viewport_size: `${window.innerWidth}x${window.innerHeight}`,
+    ...extra
+  };
+
+  emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, params)
+    .then(() => console.log('[EmailJS] notification sent:', eventType, params))
+    .catch((err) => console.error('[EmailJS] send failed:', err));
+}
+
+// Fire once when the page finishes loading.
+window.addEventListener('load', () => {
+  sendVisitNotification('Page View');
+});
+/* ========================================================= */
+
 let POSTS = [];
 
 function escapeHtml(str) {
@@ -191,7 +241,7 @@ function renderPost(post) {
       </div>
       <div class="li-post-body">
         <div class="li-post-text truncated" id="${uid}">${escapeHtml(post.body)}</div>
-        <span class="li-seemore" data-target="${uid}">…see more</span>
+        <span class="li-seemore" data-target="${uid}" data-author="${escapeHtml(post.name)}">…see more</span>
       </div>
       <div class="li-engagement">
         <div class="li-reactions">
@@ -256,8 +306,18 @@ function renderIntoColumns(containerId, posts, numCols) {
   container.querySelectorAll('.li-seemore').forEach(btn => {
     btn.addEventListener('click', () => {
       const target = document.getElementById(btn.dataset.target);
+      const wasTruncated = target.classList.contains('truncated');
       target.classList.toggle('truncated');
       btn.textContent = target.classList.contains('truncated') ? '…see more' : 'see less';
+
+      // Notify only on the expand action (not on collapse), and only once per post per visit.
+      if (wasTruncated && !notifiedTargets.has(btn.dataset.target)) {
+        notifiedTargets.add(btn.dataset.target);
+        sendVisitNotification('See More Click', {
+          post_author: btn.dataset.author || 'Unknown',
+          post_id: btn.dataset.target
+        });
+      }
     });
   });
 }
